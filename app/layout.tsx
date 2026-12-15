@@ -1,6 +1,60 @@
 import type { Metadata } from "next";
+import { Amiri, IBM_Plex_Sans, Libre_Baskerville } from "next/font/google";
 import "./globals.css";
-import WebsiteAnalytics from "./website-analytics";
-export const metadata:Metadata={metadataBase:new URL("https://www.nadvipublications.online"),title:{default:"Jamal ul Quran: Balochi Quran",template:"%s | Jamal ul Quran"},description:"Read the Quran in Arabic with Balochi translation. Download Jamal ul Quran for Android and iPhone.",alternates:{canonical:"/"},icons:{icon:"/jamal-ul-quran-logo.svg",shortcut:"/jamal-ul-quran-logo.svg"},openGraph:{title:"Jamal ul Quran: Balochi Quran",description:"Read the Quran in Arabic with Balochi translation. Download Jamal ul Quran for Android and iPhone.",url:"/",siteName:"Jamal ul Quran",type:"website",images:[{url:"/jamal-ul-quran-social-v1.png",secureUrl:"https://www.nadvipublications.online/jamal-ul-quran-social-v1.png",width:1200,height:630,type:"image/png",alt:"Jamal ul Quran app — Arabic Quran with Balochi translation"}]},twitter:{card:"summary_large_image",title:"Jamal ul Quran: Balochi Quran",description:"Read the Quran in Arabic with Balochi translation. Download Jamal ul Quran for Android and iPhone.",images:["/jamal-ul-quran-social-v1.png"]},verification:{google:"YOW0jO9YpcXKF3Zq32mJjvsoiTBu2bhwMRjazIAf9uE",other:{"msvalidate.01":"6FD755FB8D153AA627A7DF12B9B1D876"}},robots:{index:true,follow:true}};
-const publisher = {"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://www.nadvipublications.online/#developer","name":"Jamal Abdul Nasir Baluch","url":"https://www.nadvipublications.online","email":"support@nadvipublications.online"},{"@type":"Brand","@id":"https://www.nadvipublications.online/#brand","name":"Nadvi Publications","url":"https://www.nadvipublications.online","description":"Jamal ul Quran is a project of Nadvi Publications, managed by Jamal Abdul Nasir Baluch."},{"@type":"WebSite","name":"Jamal ul Quran","url":"https://www.nadvipublications.online","publisher":{"@id":"https://www.nadvipublications.online/#developer"}}]};
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(publisher).replace(/</g,"\\u003c")}}/>{children}<WebsiteAnalytics/></body></html>}
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SITE_CONFIG } from "@/lib/site-config";
+
+const baskerville = Libre_Baskerville({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-baskerville",
+  display: "swap",
+});
+
+const plex = IBM_Plex_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-plex",
+  display: "swap",
+});
+
+const amiri = Amiri({
+  subsets: ["arabic", "latin"],
+  weight: ["400", "700"],
+  variable: "--font-amiri",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_CONFIG.domain),
+  title: {
+    default: "Nadvi Publication | Home of Jamal al-Quran",
+    template: "%s | Nadvi Publication",
+  },
+  description:
+    "Nadvi Publication is an independent Islamic publishing house in Karachi, publisher of Jamal al-Quran: the Balochi Quran translation and Mushaf mobile application for Android and iPhone.",
+  alternates: {
+    canonical: "/",
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="en"
+      className={`${baskerville.variable} ${plex.variable} ${amiri.variable}`}
+    >
+      <body className="min-h-screen flex flex-col bg-paper text-ink">
+        <SiteHeader />
+        <main className="flex-1">{children}</main>
+        <SiteFooter />
+      </body>
+    </html>
+  );
+}
