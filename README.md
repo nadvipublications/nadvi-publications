@@ -37,3 +37,5 @@ The present browser demo intentionally simulates checkout because no Stripe, dat
 
 ## Public website cleanup — December 15, 2026
 The live storefront now exposes only the two publisher-supplied books, working WhatsApp enquiries, contact information and the Quran app. Sample catalogue, simulated checkout, accounts, library, admin metrics, placeholder newsletter and fabricated ratings were removed from the production component. The prior source is retained in docs/archive for reference only. The app landing includes Android/iOS links, optional choose-your-own-price disclosure, terms and privacy links. Online app payments are not active. A working branded support mailbox still needs to be provisioned and verified before replacing the existing Gmail contact or submitting the Creem review.
+
+Support email forwarding was provisioned at Namecheap: support@nadvipublications.online forwards to the owner Gmail. Owner confirmed receipt of an independently sent test message. This is receive-only forwarding, not a domain SMTP mailbox. Public app-support contacts now use the verified address.

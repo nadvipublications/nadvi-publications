@@ -71,7 +71,7 @@ export default function JamalUlQuranPage() {
         <h3>About the developer</h3>
         <p>Jamal ul Quran is personally managed by Jamal Abdul Nasir Baluch under the Nadvi Publications name. The project is not presented as an incorporated company or registered charity.</p>
         <h3>Contact and payment enquiries</h3>
-        <p>Email <a href="mailto:jnbaluch@gmail.com">jnbaluch@gmail.com</a> for app support, payment questions or refund requests. Please do not email card details or passwords.</p>
+        <p>Email <a href="mailto:support@nadvipublications.online">support@nadvipublications.online</a> for app support, payment questions or refund requests. Please do not email card details or passwords.</p>
         <div className={styles.policyLinks}><Link href="/jamal-ul-quran/terms">App and payment terms</Link><Link href="/privacy-policy">App privacy</Link><Link href="/website-privacy">Website and payment privacy</Link></div>
       </section>
     </main>
