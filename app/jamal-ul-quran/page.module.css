@@ -26,3 +26,6 @@
 
 /* Center the enlarged English project identity beneath the original logo. */
 .heroBrand{width:340px;max-width:100%;text-align:center}.heroBrand p{font-size:16.25px}.heroBrand p strong{font-size:21.25px}@media(max-width:650px){.heroBrand{width:270px}}
+
+/* Owner Nastaleeq font and centered two-line Balochi introduction. */
+@font-face{font-family:NadviBalochi;src:url("/fonts/nadvi-balochi.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}.heroCopy .balochi{font-family:NadviBalochi,serif;font-size:30px;line-height:2.35;text-align:center;margin:24px 0;letter-spacing:0}.balochi span{display:block;white-space:nowrap}@media(max-width:650px){.heroCopy .balochi{font-size:clamp(18px,4.8vw,28px);line-height:2.4}}
