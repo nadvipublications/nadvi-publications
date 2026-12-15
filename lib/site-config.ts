@@ -1,10 +1,10 @@
 export const SITE_CONFIG = {
   companyName: "Nadvi Publication",
   arabicCompanyName: "مکتبہ ندوی",
-  projectName: "Jamal al-Quran",
+  projectName: "Jamal ul Quran",
   arabicProjectTitle: "جمال القرآن",
   legalEntity: "Nadvi Publication",
-  translatorName: "Jamal Abdul Nasir Nadvi",
+  translatorName: "Jamal Abdul Nasir Baluch",
   domain: "https://www.nadvipublications.online",
   supportEmail: "support@nadvipublications.online",
   whatsappDisplay: "+92 343 2922442",
@@ -16,7 +16,7 @@ export const SITE_CONFIG = {
   appStoreUrl: "https://apps.apple.com/app/id6845934112",
   checkoutUrl: process.env.NEXT_PUBLIC_CHECKOUT_URL || "",
   digitalEdition: {
-    name: "Jamal al-Quran Early Access Edition",
+    name: "Jamal ul Quran Early Access Edition",
     priceUsd: 50,
     billingLabel: "Billed monthly · Cancel anytime",
   },

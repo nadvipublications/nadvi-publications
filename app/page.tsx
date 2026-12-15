@@ -5,19 +5,19 @@ import { PricingPackages } from "@/components/PricingPackages";
 const SCREENS = [
   {
     src: "/quran-app/reading.webp",
-    alt: "Jamal al-Quran Arabic verses and Balochi translation screen",
+    alt: "Jamal ul Quran Arabic verses and Balochi translation screen",
     title: "Arabic & Balochi Translation",
-    text: "Read every verse alongside the Balochi translation by Jamal Abdul Nasir Nadvi with direct audio playback.",
+    text: "Read every verse alongside the Balochi translation by Jamal Abdul Nasir Baluch with direct audio playback.",
   },
   {
     src: "/quran-app/mushaf.webp",
-    alt: "Jamal al-Quran 15-line and 16-line Mushaf pages",
+    alt: "Jamal ul Quran 15-line and 16-line Mushaf pages",
     title: "15-Line & 16-Line Mushaf",
     text: "Familiar Indo-Pak page layouts for daily tilawat with automatic offline bookmarks.",
   },
   {
     src: "/quran-app/duas.webp",
-    alt: "Jamal al-Quran daily duas and prayer times",
+    alt: "Jamal ul Quran daily duas and prayer times",
     title: "Duas & Offline Prayer Times",
     text: "Organized daily supplications, remembrance sections, and local prayer schedules without needing an internet connection.",
   },
@@ -28,7 +28,7 @@ const UPDATES = [
     date: "In Progress · December 2026",
     title: "Balochi Audio Version Recording",
     summary:
-      "We are actively recording and reviewing the Balochi audio version of the Quran Surah by Surah. Selected Surahs are already live inside Jamal al-Quran, and new recordings are being edited and added continuously.",
+      "We are actively recording and reviewing the Balochi audio version of the Quran Surah by Surah. Selected Surahs are already live inside Jamal ul Quran, and new recordings are being edited and added continuously.",
   },
   {
     date: "Active Maintenance",
@@ -92,14 +92,14 @@ export default function HomePage() {
               <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#d8b463]/40 bg-white p-1.5 shadow-lg">
                 <img
                   src="/jamal-ul-quran-logo.svg"
-                  alt="Jamal al-Quran emblem"
+                  alt="Jamal ul Quran emblem"
                   width={40}
                   height={40}
                   className="h-full w-full object-contain"
                 />
               </div>
               <div>
-                <p className="font-book text-xl leading-none text-[#e7ca84]">
+                <p className="font-book text-[23px] leading-none text-[#e7ca84]">
                   {SITE_CONFIG.projectName}
                 </p>
                 <p className="mt-1 text-xs font-medium tracking-wide text-white/70">
@@ -153,7 +153,7 @@ export default function HomePage() {
                 <div className="overflow-hidden rounded-[22px] bg-white">
                   <img
                     src="/quran-app/mushaf.webp"
-                    alt="Jamal al-Quran Mushaf layout preview"
+                    alt="Jamal ul Quran Mushaf layout preview"
                     width={640}
                     height={1422}
                     className="block h-auto w-full"
@@ -166,7 +166,7 @@ export default function HomePage() {
                 <div className="overflow-hidden rounded-[27px] bg-white">
                   <img
                     src="/quran-app/reading.webp"
-                    alt="Jamal al-Quran Arabic and Balochi translation screen"
+                    alt="Jamal ul Quran Arabic and Balochi translation screen"
                     width={640}
                     height={1422}
                     className="block h-auto w-full"
@@ -178,7 +178,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Inside Jamal al-Quran */}
+      {/* Inside Jamal ul Quran */}
       <section id="project" className="scroll-mt-20 border-b border-rule bg-paper py-16 md:py-24">
         <div className="mx-auto max-w-6xl px-6">
           <div className="max-w-2xl">
@@ -268,7 +268,7 @@ export default function HomePage() {
                 <div className="overflow-hidden rounded-xl border border-rule bg-paper-alt">
                   <img
                     src="/jamal-abdul-nasir-baloch.jpg"
-                    alt="Jamal Abdul Nasir Baloch, Founder of Nadvi Publication and Balochi Quran Translator"
+                    alt="Jamal Abdul Nasir Baluch, Founder of Nadvi Publication and Balochi Quran Translator"
                     width={440}
                     height={540}
                     className="block aspect-[4/5] w-full object-cover object-top"
@@ -276,7 +276,7 @@ export default function HomePage() {
                 </div>
                 <figcaption className="mt-2.5 text-xs leading-snug text-ink-muted">
                   <span className="block font-semibold text-ink">
-                    Jamal Abdul Nasir Baloch
+                    Jamal Abdul Nasir Baluch
                   </span>
                   <span>Founder &amp; Translator</span>
                 </figcaption>
@@ -286,7 +286,7 @@ export default function HomePage() {
                 <p>
                   {SITE_CONFIG.companyName} is led by{" "}
                   <strong className="font-medium text-ink">
-                    Jamal Abdul Nasir Baloch
+                    Jamal Abdul Nasir Baluch
                   </strong>
                   . Our work is dedicated to publishing authentic Islamic
                   literature and making the Balochi Quran translation of{" "}
