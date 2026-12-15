@@ -23,7 +23,7 @@ export default function InquiryModal({ book, onClose }: { book: InquiryBook; onC
         <Check className="inquiry-mark" />
         <span className="eyebrow">THANK YOU</span>
         <h2 id="inquiry-title">Thank you for your interest</h2>
-        <p>WhatsApp has opened with your enquiry about <strong>{book.title}</strong>. We will provide more information about the book and other details.</p>
+        <p>Use WhatsApp to review and send your enquiry about <strong>{book.title}</strong>. We will provide more information about the book and other details.</p>
         <p>Have a nice day.</p>
         <button type="button" onClick={onClose}>Close</button>
       </section>

@@ -28,7 +28,7 @@ export default function SubmitBook() {
         <span className="eyebrow">PUBLISH WITH NADVI</span>
         <h1>Place your book on our shelf</h1>
         <p>Authors and publishers may send us a book proposal for editorial review. Start with the details below; please do not send a complete manuscript through a public link.</p>
-        <div className="submission-safety"><ShieldCheck /><span><strong>Secure manuscript handling</strong>Shortlisted proposals receive a private, time-limited upload link. Files are reviewed privately and are never placed in the public website folder.</span></div>
+        <div className="submission-safety"><ShieldCheck /><span><strong>Start with a short proposal</strong>This form prepares a WhatsApp message for you to review and send. Please do not include a full manuscript or sensitive documents. We will discuss any next steps directly.</span></div>
       </section>
       <form className="submission-form" onSubmit={submit}>
         <BookUp />

@@ -31,3 +31,5 @@ test('home links and crawler discovery include the app page',async()=>{
  const robots=await(await fetch(`${base}/robots.txt`)).text();assert.ok(robots.includes('Allow: /'));assert.ok(robots.includes('https://www.nadvipublications.online/sitemap.xml'));
  const sitemap=await(await fetch(`${base}/sitemap.xml`)).text();assert.ok(sitemap.includes(canonical));assert.ok(!sitemap.includes('nadvi.example'));
 });
+
+test("app landing exposes both stores and honest support terms",async()=>{const html=await(await fetch(`${base}/jamal-ul-quran`)).text();for(const text of ["https://apps.apple.com/app/id6845934112","/jamal-ul-quran/terms","mailto:jnbaluch@gmail.com","Online payments are not yet available.","There is no fixed app price or required payment."])assert.ok(html.includes(text),text);for(const path of ["/jamal-ul-quran/terms","/contact","/website-privacy"])assert.equal((await fetch(base+path)).status,200,path);const home=await(await fetch(base)).text();for(const text of ["The Quiet Minaret","NOW PREVIEWING","out of 5 stars","Demo Reader","Test secure checkout"])assert.ok(!home.includes(text),text);});
