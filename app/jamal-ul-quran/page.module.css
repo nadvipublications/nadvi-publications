@@ -36,3 +36,6 @@
 
 /* Clear and prominent invitation above the Quran logo. */
 .heroCopy>.eyebrow{font-size:14px;font-weight:700;letter-spacing:.6px;line-height:1.5;margin-bottom:8px}@media(max-width:650px){.heroCopy>.eyebrow{font-size:13px;letter-spacing:.4px}}
+
+/* Center the invitation on the same axis as the original Quran logo. */
+.heroCopy>.eyebrow{width:340px;max-width:100%;text-align:center;font-size:17.5px}@media(max-width:650px){.heroCopy>.eyebrow{width:270px;font-size:16.25px}}
