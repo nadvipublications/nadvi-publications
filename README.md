@@ -13,3 +13,5 @@ The owner approved support@nadvipublications.online, +92 343 2922442, and the Ka
 
 ## Payments
 The app remains free. A one-time pay-what-you-want checkout is proposed but not active. Do not show functional payment buttons or claim provider approval before onboarding is complete. Never commit credentials or personal verification documents.
+
+Branding: Jamal ul Quran is the primary product name, with the line “A digital app by Nadvi Digital Studio”. The legal owner remains Jamal Abdul Nasir Baluch. Website and legal pages explicitly explain that the Google Play listing uses Nadvi Publications. No registered-company status or provider approval is implied.

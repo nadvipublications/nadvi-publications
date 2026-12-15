@@ -14,7 +14,7 @@ test('initial GET HTML contains complete crawler metadata and correct download d
  assert.match(head,new RegExp(`<link rel="canonical" href="${canonical}"`));
  for(const key of ['description','og:description','twitter:description']) assert.ok(get(key)?.includes('Balochi translation'),key);
  for(const key of ['og:title','twitter:title']) assert.equal(get(key),'Jamal ul Quran: Balochi Quran');
- assert.equal(get('og:type'),'website'); assert.equal(get('og:site_name'),'Nadvi Publications');
+ assert.equal(get('og:type'),'website'); assert.equal(get('og:site_name'),'Jamal ul Quran');
  assert.equal(get('og:url'),canonical);
  for(const key of ['og:image','og:image:secure_url','twitter:image'])assert.equal(get(key),social,key);
  assert.equal(get('og:image:type'),'image/png');assert.equal(get('og:image:width'),'1200');assert.equal(get('og:image:height'),'630');assert.ok(get('og:image:alt'));
@@ -43,3 +43,5 @@ test("root website is app-only and retired catalogue is not public",async()=>{
  const sitemap=await(await fetch(base+"/sitemap.xml")).text();for(const path of ["/books","/ebooks","/audiobooks","/submit-a-book"])assert.ok(!sitemap.includes(path),path);
  const contact=await(await fetch(base+"/contact")).text();assert.ok(!contact.includes("publishing enquiries"));
 });
+
+test("digital brand and legal owner relationship are consistent",async()=>{for(const path of ["/","/jamal-ul-quran","/jamal-ul-quran/terms","/website-privacy"]){const html=await(await fetch(base+path)).text();for(const text of ["Nadvi Digital Studio","Jamal Abdul Nasir Baluch","The app is listed on Google Play under Nadvi Publications."])assert.ok(html.includes(text),`${path}: ${text}`);}});
