@@ -17,3 +17,6 @@
 /* Fit the header identity to narrow phones without wrapping either text line. */
 .brand{min-width:0;max-width:100%}.brand>span{min-width:0;white-space:nowrap}.brand small{white-space:nowrap}.brand img{flex-shrink:0}
 @media(max-width:650px){.brand{font-size:clamp(15px,4.92vw,19.2px);gap:10px}.brand img{width:clamp(44px,14.77vw,57.6px)}.brand small{font-size:clamp(8px,2.56vw,10px)}.header nav{white-space:nowrap}}
+
+/* Official unmodified store artwork; preserve badge proportions and clear space. */
+.storeButtons{gap:12px;align-items:center;flex-wrap:wrap}.storeButtons a,.storeButtons a:nth-child(2){flex:0 0 auto;min-width:0;max-width:100%;width:auto;height:60px;padding:10px 0;background:transparent;border:0;border-radius:0;box-shadow:none;display:inline-flex;align-items:center}.storeButtons a:nth-child(2){padding:0}.storeButtons img{display:block;object-fit:contain}.storeButtons .appleBadge{width:120px;height:40px}.storeButtons .playBadge{width:154px;height:60px}.footer .storeCredit{font-size:10px;line-height:1.6;border:0;padding-top:0}
