@@ -42,3 +42,6 @@
 
 /* Keep the project story directly beneath its heading with larger body copy. */
 .aboutSection{display:block}.aboutSection>div:last-child{max-width:850px}.aboutSection p{font-size:16.5px}.aboutSection h2{margin-bottom:16px}
+
+/* Consistent bold section labels: 10px plus two typographic points. */
+.page .eyebrow{font-size:12.6667px;font-weight:700;line-height:1.5}
