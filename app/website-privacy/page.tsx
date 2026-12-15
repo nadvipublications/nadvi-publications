@@ -9,11 +9,11 @@ export const metadata: Metadata = {
 
 export default function WebsitePrivacy() {
   return <div className="privacy-shell">
-    <header className="privacy-header"><Link href="/">Nadvi Digital Studio</Link><Link href="/">Back to website</Link></header>
+    <header className="privacy-header"><Link href="/">Nadvi Publications</Link><Link href="/">Back to website</Link></header>
     <main className="privacy-page"><article>
       <h1>Website privacy and analytics</h1>
       <p>This page describes analytics on the Jamal ul Quran website. For the Jamal ul Quran mobile application, read the <Link href="/privacy-policy">app privacy policy</Link>.</p>
-      <p>Nadvi Digital Studio is the digital brand used by Jamal Abdul Nasir Baluch for Jamal ul Quran. The app is listed on Google Play under Nadvi Publications.</p><h2>Your choice</h2>
+      <p>Jamal ul Quran is a project of Nadvi Publications, personally managed by Jamal Abdul Nasir Baluch.</p><h2>Your choice</h2>
       <p>Google Analytics loads only after you choose “Allow analytics”. Rejecting analytics does not prevent you from browsing the website. We store your choice in your browser’s local storage. Use “Cookie preferences” to change it. Withdrawing permission reloads the page to stop analytics and removes this website’s Google Analytics cookies.</p>
       <h2>What analytics measures</h2>
       <p>If allowed, Google Analytics measures page views and interactions such as scrolling, outbound links and downloads, along with browser, device and approximate location information. Google receives technical information needed to process these visits. Analytics cookies help distinguish visits. We do not enable Google signals or advertising personalization in this website tag.</p>

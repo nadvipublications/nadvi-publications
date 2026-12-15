@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
       </header>
       <main className="privacy-page"><article>
 <h1>Privacy Policy</h1>
-    <p>Website and digital app brand: Nadvi Digital Studio, managed by Jamal Abdul Nasir Baluch. The app is listed on Google Play under Nadvi Publications. For app support, contact <a href="mailto:support@nadvipublications.online">support@nadvipublications.online</a>.</p><p className="privacy-updated">Last updated: October 30, 2026</p>
+    <p>Jamal ul Quran is a project of Nadvi Publications, managed by Jamal Abdul Nasir Baluch. For app support, contact <a href="mailto:support@nadvipublications.online">support@nadvipublications.online</a>.</p><p className="privacy-updated">Last updated: October 30, 2026</p>
     <p>{"Nadvi Publications (\"we\", \"our\", or \"us\") provides the Al Quran (Jamal al-Qur'an) mobile application (the \"App\")."}</p>
     <h2>{"1. About this policy and the App"}</h2>
     <p>{"This policy covers the Al Quran (Jamal al-Qur'an) mobile application published by Nadvi Publications. It describes the current Android app prepared on October 30, 2026, including Quran and Dua reading, Arabic-script choices, Balochi translation, downloaded recitation, and offline Prayer Times. The website privacy-policy page publishes this same mobile-app policy; it is not a description of unrelated website shopping or payment services."}</p>

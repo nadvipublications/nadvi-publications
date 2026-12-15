@@ -20,3 +20,6 @@
 
 /* Official unmodified store artwork; preserve badge proportions and clear space. */
 .storeButtons{gap:12px;align-items:center;flex-wrap:wrap}.storeButtons a,.storeButtons a:nth-child(2){flex:0 0 auto;min-width:0;max-width:100%;width:auto;height:60px;padding:10px 0;background:transparent;border:0;border-radius:0;box-shadow:none;display:inline-flex;align-items:center}.storeButtons a:nth-child(2){padding:0}.storeButtons img{display:block;object-fit:contain}.storeButtons .appleBadge{width:120px;height:40px}.storeButtons .playBadge{width:154px;height:60px}.footer .storeCredit{font-size:10px;line-height:1.6;border:0;padding-top:0}
+
+/* The original Quran logo identifies the project prominently in the hero. */
+.heroBrand{margin-bottom:24px}.heroWordmark{display:block;width:340px;max-width:100%;height:auto;object-fit:contain}.heroBrand p{font-size:13px;line-height:1.7;margin:14px 0 0;color:var(--muted)}.heroBrand p strong{display:block;font-size:17px;color:var(--green)}.heroBrand p span{display:block}.heroCopy h1{margin-top:12px}@media(max-width:650px){.heroWordmark{width:270px}.heroBrand{margin-bottom:20px}}
