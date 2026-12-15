@@ -67,12 +67,12 @@ export function PricingPackages() {
           </ul>
         </div>
 
-        <div className="mt-8 flex flex-wrap items-center gap-3">
-          <a href={SITE_CONFIG.googlePlayUrl} target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play" className="inline-flex h-[60px] items-center">
-            <img src="/store-badges/google-play.png" width={154} height={60} alt="Get it on Google Play" className="h-[60px] w-[154px] object-contain" />
+        <div className="mt-8 flex flex-wrap items-start gap-4">
+          <a href={SITE_CONFIG.googlePlayUrl} target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play" className="relative block h-12 w-[161px] shrink-0 overflow-hidden">
+            <img src="/store-badges/google-play.png" width={154} height={60} alt="Get it on Google Play" className="absolute left-[-11.72px] top-[-11.71px] h-[71.43px] w-[184.57px] max-w-none" />
           </a>
-          <a href={SITE_CONFIG.appStoreUrl} target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store" className="inline-flex h-[60px] items-center">
-            <img src="/store-badges/app-store.svg" width={120} height={40} alt="Download on the App Store" className="h-10 w-[120px] object-contain" />
+          <a href={SITE_CONFIG.appStoreUrl} target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store" className="block h-12 w-[144px] shrink-0">
+            <img src="/store-badges/app-store.svg" width={120} height={40} alt="Download on the App Store" className="block h-12 w-[144px]" />
           </a>
         </div>
       </div>
