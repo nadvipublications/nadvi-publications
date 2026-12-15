@@ -9,3 +9,7 @@
 /* Keep navigation visible while reading and leave anchor headings unobscured. */
 .header{position:sticky;top:0;z-index:80;background:var(--paper,#fff)}
 .section,.gallerySection,.aboutSection,.faqSection,.support,.contact{scroll-margin-top:125px}
+
+/* Owner-approved header sizing: title and logo enlarged by twenty percent. */
+.brand{font-size:21.6px}.brand img{width:78px;height:auto}.brand small{font-size:11px;letter-spacing:0;text-transform:none;line-height:1.7}
+@media(max-width:650px){.brand{font-size:19.2px}.brand img{width:57.6px;height:auto}.brand small{font-size:10px}.header{flex-wrap:wrap}}
