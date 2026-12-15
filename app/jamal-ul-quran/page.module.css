@@ -13,3 +13,7 @@
 /* Owner-approved header sizing: title and logo enlarged by twenty percent. */
 .brand{font-size:21.6px}.brand img{width:78px;height:auto}.brand small{font-size:11px;letter-spacing:0;text-transform:none;line-height:1.7}
 @media(max-width:650px){.brand{font-size:19.2px}.brand img{width:57.6px;height:auto}.brand small{font-size:10px}.header{flex-wrap:wrap}}
+
+/* Fit the header identity to narrow phones without wrapping either text line. */
+.brand{min-width:0;max-width:100%}.brand>span{min-width:0;white-space:nowrap}.brand small{white-space:nowrap}.brand img{flex-shrink:0}
+@media(max-width:650px){.brand{font-size:clamp(15px,4.92vw,19.2px);gap:10px}.brand img{width:clamp(44px,14.77vw,57.6px)}.brand small{font-size:clamp(8px,2.56vw,10px)}.header nav{white-space:nowrap}}
