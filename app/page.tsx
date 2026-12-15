@@ -1,2 +1,1 @@
-import Storefront from "./storefront";
-export default function HomePage() { return <Storefront />; }
+export { default, metadata } from "./jamal-ul-quran/page";

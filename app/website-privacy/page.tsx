@@ -22,7 +22,7 @@ export default function WebsitePrivacy() {
       <p>For Jamal ul Quran support and payment enquiries, contact <a href="mailto:support@nadvipublications.online">support@nadvipublications.online</a>. We use the information you choose to send to answer your enquiry and resolve issues. Ask us to correct or delete correspondence; legal recordkeeping requirements may limit deletion.</p>
       <p>Online support checkout is not yet active. If enabled, it will open an external payment provider. That provider will process payment, billing and verification details under its own privacy notice. We may receive a payment reference, payer contact details, amount and status for support and accounting. We do not request full card details by email or store them on this website. The provider and its privacy notice will be identified before checkout is launched.</p>
       <h2>Other website storage and contact</h2>
-      <p>The bookstore may store your cart in your browser. Following a WhatsApp, Google Play or other external link takes you to a service with its own privacy practices. Contact us about this website at <a href="mailto:nadvipublications@gmail.com">nadvipublications@gmail.com</a>.</p>
+      <p>Following a WhatsApp, Google Play or other external link takes you to a service with its own privacy practices. Contact us about this website at <a href="mailto:support@nadvipublications.online">support@nadvipublications.online</a>.</p>
     </article></main>
   </div>;
 }

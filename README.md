@@ -42,3 +42,6 @@ Support email forwarding was provisioned at Namecheap: support@nadvipublications
 
 ## Professional app landing — December 15, 2026
 The owner deferred the Creem review. The app page now contains an app-focused hero, real screenshots, reading/audio/dua details, availability limitations, pay-what-you-want disclosure, FAQ and public developer contact. Postal address and +92 343 2922442 were supplied and explicitly approved for public use by the owner. Screenshot webp files are compressed derivatives of actual local Android QA captures (Index-Only-Surah-Reader.png, Index-Only-Dua-Reader.png and jamal-emulator-screen.png); no screenshot text was regenerated. No ratings, payment availability, full Balochi-audio coverage or store-review approval is fabricated. Creem remains unsubmitted.
+
+## App-only public website
+At the owner request, the root homepage now presents the Jamal ul Quran app landing page. The old book catalogue and sales routes redirect to the homepage, are removed from the sitemap, and no longer import the storefront component. Bookstore artwork is preserved in docs/archive/bookstore-artwork outside public. App contacts, terms and website metadata describe the digital app. Creem review remains deferred. This changes the actual public website scope; it does not alter previous correspondence or imply provider approval.
