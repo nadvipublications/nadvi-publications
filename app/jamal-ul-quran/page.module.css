@@ -5,3 +5,7 @@
 @media(prefers-reduced-motion:reduce){.page{scroll-behavior:auto}}
 
 .brandCredit{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:23px 0 0;padding-top:17px;border-top:1px solid #deddd0;max-width:410px}.brandCredit strong{color:var(--green);font-size:12px;letter-spacing:.2px}.aboutSection .brandRelationship{padding:17px 0 0;border-top:1px solid #d6dccc;font-size:13px;line-height:1.85}.footer small{line-height:1.7}
+
+/* Keep navigation visible while reading and leave anchor headings unobscured. */
+.header{position:sticky;top:0;z-index:80;background:var(--paper,#fff)}
+.section,.gallerySection,.aboutSection,.faqSection,.support,.contact{scroll-margin-top:125px}
