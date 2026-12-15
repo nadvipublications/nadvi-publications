@@ -39,3 +39,6 @@
 
 /* Center the invitation on the same axis as the original Quran logo. */
 .heroCopy>.eyebrow{width:340px;max-width:100%;text-align:center;font-size:17.5px}@media(max-width:650px){.heroCopy>.eyebrow{width:270px;font-size:16.25px}}
+
+/* Keep the project story directly beneath its heading with larger body copy. */
+.aboutSection{display:block}.aboutSection>div:last-child{max-width:850px}.aboutSection p{font-size:16.5px}.aboutSection h2{margin-bottom:16px}
