@@ -148,6 +148,9 @@ export function PricingPackages() {
             </Link>
             .
           </p>
+          <p className="text-center text-xs text-white/75">
+            Already subscribed? <Link href="/billing" className="underline underline-offset-2">Manage your subscription</Link>
+          </p>
         </div>
       </div>
     </div>

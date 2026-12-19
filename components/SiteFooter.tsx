@@ -68,6 +68,11 @@ export function SiteFooter() {
                   Pricing &amp; Early Access
                 </Link>
               </li>
+              <li>
+                <Link href="/billing" className="hover:text-white">
+                  Manage Subscription
+                </Link>
+              </li>
             </ul>
           </div>
 

@@ -15,6 +15,7 @@ export const SITE_CONFIG = {
     "https://play.google.com/store/apps/details?id=com.nadvipublications.alquran",
   appStoreUrl: "https://apps.apple.com/app/id6845934112",
   checkoutUrl: process.env.NEXT_PUBLIC_CHECKOUT_URL || "",
+  customerPortalUrl: "https://www.creem.io/portal/login",
   digitalEdition: {
     name: "Jamal ul Quran Early Access Edition",
     priceUsd: 50,
